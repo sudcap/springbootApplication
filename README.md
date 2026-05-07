@@ -1,0 +1,1259 @@
+# Introduction 
+TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+
+# Getting Started
+TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
+1.	Installation process
+2.	Software dependencies
+3.	Latest releases
+4.	API references
+
+# Build and Test
+TODO: Describe and show how to build your code and run the tests. 
+
+# Contribute
+TODO: Explain how other users and developers can contribute to make your code better. 
+
+If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
+- [ASP.NET Core](https://github.com/aspnet/Home)
+- [Visual Studio Code](https://github.com/Microsoft/vscode)
+- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+
+Email/Username: odl_user_2177360@sandboxailabs1009.onmicrosoft.com
+Password: nrm+x&CM
+http://dev.azure.com/odluser2177360
+
+https://github.com/
+user: guddumnr@gmail.com via google
+
+In windows powershell
+winget install -e --id Microsoft.AzureCLI
+For Azure CLI
+
+PS C:\Users\alexsud> az login --user odl_user_2177360@sandboxailabs1009.onmicrosoft.com --password nrm+x&CM
+
+using windows powershell
+PS C:\Users\alexsud> az login
+Select the account you want to log in with. For more information on login with Azure CLI, see https://go.microsoft.com/fwlink/?linkid=2271136
+User Cancelled in Transfer token flow. Status: Response_Status.Status_UserCanceled, Error code: 0, Tag: 508344210
+Run the command below to authenticate interactively; additional arguments may be added as needed:
+az logout
+az login
+PS C:\Users\alexsud> az login
+Select the account you want to log in with. For more information on login with Azure CLI, see https://go.microsoft.com/fwlink/?linkid=2271136
+
+Retrieving tenants and subscriptions for the selection...
+The following tenants don't contain accessible subscriptions. Use `az login --allow-no-subscriptions` to have tenant level access.
+f871d17e-efcd-44c7-ba5a-0162efa2fded 'CloudLabs.AI User'
+
+[Tenant and subscription selection]
+
+No     Subscription name        Subscription ID                       Tenant
+-----  -----------------------  ------------------------------------  --------------------
+[1] *  Sandbox AI DS - 1003588  0e994a59-41c9-4c88-876c-e52fb9f9fe06  Sandbox AI Labs 1009
+
+The default is marked with an *; the default tenant is 'Sandbox AI Labs 1009' and subscription is 'Sandbox AI DS - 1003588' (0e994a59-41c9-4c88-876c-e52fb9f9fe06).
+
+Select a subscription and tenant (Type a number or Enter for 
+============================================================================
+Spring Boot Extension Pack v0.2.2 install 
+
+winget install Oracle.JDK.25 
+mvn 3.9.14
+
+
+mvn clean compile
+mvn spring-boot:run
+=====================================
+winget install --id Git.Git -e --source winget
+
+user: odl_user_2177360
+password: xxxx
+
+git remote add origin https://odluser2177360@dev.azure.com/odluser2177360/odluser2177360/_git/odluser2177360
+PS C:\AlexSud\codebase\Sprinbootbackend\demo> git push -u origin --all
+
+https://dev.azure.com/odluser2177360/odluser2177360/_git/springbootApplication
+
+cd C:\AlexSud\codebase\Sprinbootbackend\demo
+git remote add origin https://odluser2177360@dev.azure.com/odluser2177360/odluser2177360/_git/springbootApplication
+git fetch origin
+git checkout -b master origin/master   # create local tracking branch from remote
+git branch
+git checkout master
+git add .
+ git config --global user.email "sudhanshu.g.kumar@capgemini.com"
+ git config --global user.name "Sudhanshu kumar"
+ git commit -m "Initial commit sprinboot application"
+git push origin master
+=================================================
+Docker Desktop AMD download for windows
+PS C:\Windows\system32> wsl --install
+Downloading: Ubuntu
+Installing: Ubuntu
+Distribution successfully installed. It can be launched via 'wsl.exe -d Ubuntu'
+Launching Ubuntu...
+Provisioning the new WSL instance Ubuntu
+This might take a while...
+Create a default Unix user account: alexsud
+New password: Orange@123
+Retype new password:
+passwd: password updated successfully
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+=======================================================
+docker build -t demo-app:local .
+docker run -p 8080:8080 demo-app:local
+===============================================
+Azure container Registry(ACR)
+1. az acr create \
+  --resource-group rg-odl_user_2177360-3229 \
+  --name demospringbootappl \
+  --sku Basic
+  
+  2. az acr create \
+  --resource-group rg-odl_user_2177360-3229 \
+  --name demohackathonacr \
+  --sku Basic
+  
+  az acr create \ --resource-group rg-odl_user_2177360-3229 \ --name demohackathonacr \ --sku Basic
+resutl:
+{
+  "adminUserEnabled": false,
+  "anonymousPullEnabled": false,
+  "autoGeneratedDomainNameLabelScope": "Unsecure",
+  "creationDate": "2026-04-22T22:54:02.393398+00:00",
+  "dataEndpointEnabled": false,
+  "dataEndpointHostNames": [],
+  "encryption": {
+    "keyVaultProperties": null,
+    "status": "disabled"
+  },
+  "endpointProtocol": "IPv4",
+  "id": "/subscriptions/0e994a59-41c9-4c88-876c-e52fb9f9fe06/resourceGroups/rg-odl_user_2177360-3229/providers/Microsoft.ContainerRegistry/registries/demohackathonacr",
+  "identity": null,
+  "location": "eastus2",
+  "loginServer": "demohackathonacr.azurecr.io",
+  "metadataSearch": "Disabled",
+  "name": "demohackathonacr",
+  "networkRuleBypassAllowedForTasks": false,
+  "networkRuleBypassOptions": "AzureServices",
+  "networkRuleSet": null,
+  "policies": {
+    "azureAdAuthenticationAsArmPolicy": {
+      "status": "enabled"
+    },
+    "exportPolicy": {
+      "status": "enabled"
+    },
+    "quarantinePolicy": {
+      "status": "disabled"
+    },
+    "retentionPolicy": {
+      "days": 7,
+      "lastUpdatedTime": "2026-04-22T22:54:08.855062+00:00",
+      "status": "disabled"
+    },
+    "softDeletePolicy": {
+      "lastUpdatedTime": "2026-04-22T22:54:08.855104+00:00",
+      "retentionDays": 7,
+      "status": "disabled"
+    },
+    "trustPolicy": {
+      "status": "disabled",
+      "type": "Notary"
+    }
+  },
+  "privateEndpointConnections": [],
+  "provisioningState": "Succeeded",
+  "publicNetworkAccess": "Enabled",
+  "regionalEndpointHostNames": [],
+  "regionalEndpoints": "Disabled",
+  "resourceGroup": "rg-odl_user_2177360-3229",
+  "roleAssignmentMode": "LegacyRegistryPermissions",
+  "sku": {
+    "name": "Basic",
+    "tier": "Basic"
+  },
+  "status": null,
+  "systemData": {
+    "createdAt": "2026-04-22T22:54:02.393398+00:00",
+    "createdBy": "odl_user_2177360@sandboxailabs1009.onmicrosoft.com",
+    "createdByType": "User",
+    "lastModifiedAt": "2026-04-22T22:54:02.393398+00:00",
+    "lastModifiedBy": "odl_user_2177360@sandboxailabs1009.onmicrosoft.com",
+    "lastModifiedByType": "User"
+  },
+  "tags": {},
+  "type": "Microsoft.ContainerRegistry/registries",
+  "zoneRedundancy": "Disabled"
+  ==============================
+ 3. Login Docker to ACR:
+az acr login --name <uniqueACRName>
+az acr login --name demohackathonacr
+login succeeded
+Step 4: Tag & push image to ACR
+Get ACR login server:
+az acr show \  --name <uniqueACRName> \  --query loginServer \  --output tsv ``
+login server is demohackathonacr.azurecr.io
+alexsud@vm-ai-agenticde:/mnt/c/Windows/system32$ az acr show \
+  --name demohackathonacr \
+  --query loginServer \
+  --output tsv
+``
+demohackathonacr.azurecr.io (result set)
+===========================
+Tag image:
+sudo docker tag demo-app:local demohackathonacr.azurecr.io/demo-app:v6
+[sudo] password for alexsud:Orange@123
+
+Push image:
+sudo docker push demohackathonacr.azurecr.io/demo-app:v6
+The push refers to repository [demohackathonacr.azurecr.io/demo-app]
+a5d1e21356a4: Waiting
+d3300773eb35: Waiting
+c7a087e3676b: Waiting
+98192375074d: Waiting
+e724d96c5cee: Waiting
+6a0ac1617861: Waiting
+997786f2b40c: Waiting
+aa37beeac38d: Waiting
+7af76732d1c8: Waiting
+error from registry: authentication required, visit https://aka.ms/acr/authorization for more information. CorrelationId: fd76f728-42d9-4ba2-9224-88beb0e16c77
+
+https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-built-in-roles-overview?tabs=registries-configured-with-rbac-registry-abac-repository-permissions
+ Login to ACR
+ az acr login --name demohackathonacr
+ az acr update --name demohackathonacr --admin-enabled true
+ az acr credential show --name demohackathonacr
+ after exit from windows powershell and run dicker push command again
+ 
+ ===========================================================================
+ Step 5: Create AKS cluster
+ az aks create \
+  --resource-group <your-rg-name> \
+  --name demo-aks \
+  --node-count 1 \
+  --generate-ssh-keys \
+  --attach-acr <uniqueACRName>
+  used below one as single command did not work as above
+  used below one as single command did not work as above
+ az aks create  --resource-group rg-odl_user_2177360-3229  --name demo-aks  --node-count 2  --generate-ssh-keys  --attach-acr demohackathonacr
+  
+  resultset
+  SSH key files 'C:\Users\alexsud\.ssh\id_rsa' and 'C:\Users\alexsud\.ssh\id_rsa.pub' have been generated under ~/.ssh to allow SSH access to the VM. If using machines without permanent storage like Azure Cloud Shell without an attached file share, back up your keys to a safe location
+ \ ProvisioningControlPlane ..
+  - CreatingAgentPools ..
+   / CreatingAgentPools: 0/2 nodes completed ..
+    / CreatingAgentPools: 2/2 nodes completed ..
+	
+	This creates:
+
+AKS cluster
+Node pool
+Networking
+Connects ACR automatically
+
+Expect 5–10 minutes.
+========================================
+Step 6: Connect kubectl to AKS
+az aks get-credentials \
+  --resource-group rg-odl_user_2177360-3229 \
+  --name demo-aks
+  
+  az aks get-credentials --resource-group rg-odl_user_2177360-3229 --name demo-aks
+  
+   kubectl get nodes
+NAME                                STATUS   ROLES    AGE   VERSION
+aks-nodepool1-16474227-vmss000000   Ready    <none>   12m   v1.34.4
+aks-nodepool1-16474227-vmss000001   Ready    <none>   12m   v1.34.4
+PS C:\Windows\system32>
+================================================================
+ Step 7: Deploy app to AKS
+ apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: 
+  
+  
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: demo-app
+  template:
+    metadata:
+      labels:
+        app: demo-app
+    spec:
+      containers:
+      - name: demo-app
+        image: myacr123.azurecr.io/demo-app:v1
+        ports:
+        - containerPort: 8080
+=
+PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> kubectl apply -f deployment.yaml
+deployment.apps/demo-app created
+PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> 
+PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> kubectl get pods
+NAME                        READY   STATUS         RESTARTS   AGE
+demo-app-5fcdbb7788-vmh6h   0/1     ErrImagePull   0          33s
+PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> 
+ kubectl describe pod demo-app-5fcdbb7788-vmh6h
+ mss000001
+  Normal   Pulling    3m29s (x5 over 6m25s)  kubelet            Pulling image "myacr123.azurecr.io/demo-app:v1"
+  Warning  Failed     3m29s (x5 over 6m25s)  kubelet            Failed to pull image "myacr123.azurecr.io/demo-app:v1": failed to pull and unpack image "myacr123.azurecr.io/demo-app:v1": failed to resolve reference "myacr123.azurecr.io/demo-app:v1": unexpected status from HEAD request to https://myacr123.azurecr.io/v2/demo-app/manifests/v1: 403 Forbidden
+  Warning  Failed     3m29s (x5 over 6m25s)  kubelet            Error: ErrImagePull
+  Warning  Failed     79s (x20 over 6m25s)   kubelet            Error: ImagePullBackOff
+  Normal   BackOff    66s (x21 over 6m25s)   kubelet  
+  
+  PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> kubectl get pods                                                                   
+NAME                        READY   STATUS        RESTARTS   AGE
+demo-app-5fcdbb7788-vmh6h   0/1     Terminating   0          8m56s
+demo-app-7dbd8bbbdb-4xjfg   1/1     Running       0          5s
+PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> kubectl get pods
+NAME                        READY   STATUS    RESTARTS   AGE
+demo-app-7dbd8bbbdb-4xjfg   1/1     Running   0          11s
+PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> 
+
+ kubectl expose deployment demo-app --type=LoadBalancer --port=80 --target-port=8080
+Error from server (AlreadyExists): services "demo-app" already exists
+PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> 
+kubectl delete service demo-app
+kubectl expose deployment demo-app --type=LoadBalancer --port=80 --target-port=8080
+service/demo-app exposed
+PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> 
+===================================================
+Step 8: Expose service
+
+kubectl expose deployment demo-app \
+  --type=LoadBalancer \
+  --port=80 \
+  --target-port=8080
+
+kubectl expose deployment demo-app --type=LoadBalancer --port=80 --target-port=8080
+PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> kubectl expose deployment demo-app --type=LoadBalancer --port=80 --target-port=8080 service/demo-app exposed
+
+kubectl get svc
+PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> kubectl get svc
+
+NAME         TYPE           CLUSTER-IP    EXTERNAL-IP    PORT(S)        AGE
+demo-app     LoadBalancer   10.0.85.119   4.152.29.238   80:30577/TCP   53s
+kubernetes   ClusterIP      10.0.0.1      <none>         443/TCP        27m
+ kubectl get svc                                                                    
+NAME         TYPE           CLUSTER-IP    EXTERNAL-IP       PORT(S)        AGE
+demo-app     LoadBalancer   10.0.205.43   130.213.241.111   80:31226/TCP   28s
+kubernetes   ClusterIP      10.0.0.1      <none>            443/TCP        36m (correct one)
+PS C:\AlexSud\codebase\Sprinbootbackend\demo\k8s> 
+=================================================================
+we received error during azure deployment pipelien run
+#20260423.1 • Add AKS build and deploy pipeline
+https://dev.azure.com/odluser2177360/odluser2177360/_build/results?buildId=2&view=results
+
+##[error]No hosted parallelism has been purchased or granted. To request a free parallelism grant, please fill out the following form https://aka.ms/azpipelines-parallelism-request
+Pool: Azure Pipelines
+Image: ubuntu-latest
+
+Job preparation parameters
+so requested 
+https://aka.ms/azpipelines-parallelism-request
+
+============================================================================
+GitHUb copilot access
+user:odluser2177360
+passwd: nrm+x&CM2026
+email: sudhanshu.g.kumar@capgemini.com
+====================================================
+To install python
+https://www.python.org/downloads/
+Or get the standalone installer for Python 3.14.4
+
+pip install -r requirements.txt
+
+Added 
+Below is a practical, end‑to‑end starter codebase and architecture for what you described:
+
+✅ Python + VS Code
+✅ requirements.txt
+✅ settings.py for Azure OpenAI / Microsoft Foundry
+✅ Spring Boot app running on Azure AKS
+✅ Agentic AI orchestration layer (metrics → RCA → action → monitor → communication)
+✅ Streamlit UI
+✅ LangChain + multi‑agent framework (MAF‑style)
+✅ Azure OpenAI / Microsoft Foundry LLM
+✅ Observability + AKS integration
+
+1. High‑Level Architecture (AKS + Agentic AI)
+┌────────────┐        ┌─────────────┐
+│ Streamlit  │ ─────► │ Orchestrator│
+│ (UI)       │        │  Agent      │
+└────────────┘        └─────┬───────┘
+                             │
+        ┌───────────┬────────┼──────────┬───────────┐
+        │           │        │          │           │
+ ┌──────────┐ ┌─────────┐ ┌────────┐ ┌─────────┐ ┌────────────┐
+ │Metric    │ │RCA      │ │Action  │ │Monitor  │ │Comm Agent │
+ │Agent     │ │Agent    │ │Agent   │ │Agent    │ │(Teams/   │
+ └──────────┘ └─────────┘ └────────┘ └─────────┘ │Email/ITSM)
+                                                     └──────────┘
+                             │
+                        ┌──────────┐
+                        │ AKS      │
+                        │ Spring   │
+                        │ Boot App │
+                        └──────────┘
+
+
+2. requirements.txt (Python)
+3. settings.py – Azure OpenAI / Microsoft Foundry
+ 3.1.env example
+4. LLM Initialization (Azure OpenAI / Foundry)
+5. Agent Definitions (MAF‑Style)
+ 5.1 RCA Agent (LLM‑Driven)
+ 5.2.Action Agent (Safe Auto‑Remediation)
+ 5.3 Monitor Agent
+ 5.4 Communication Agent (Teams / ITSM)
+6. Orchestrator (Agentic Control Plane)
+7. Streamlit UI (Operations Dashboard)
+streamlit run app.py
+after run streamlit , run below 
+http://localhost:8501/
+
+8. Spring Boot App (AKS Side – Minimal)
+@RestController
+public class HealthController {
+
+    @GetMapping("/health")
+    public Map<String, String> health() {
+        return Map.of("status", "UP");
+    }
+}
+
+Expose metrics:
+YAMLmanagement:  endpoints:    web:      exposure:        include: prometheus,health
+``
+
+9. Azure AKS Deployment Notes
+✅ Deploy components as separate pods
+
+streamlit-ui
+agent-orchestrator
+springboot-app
+
+✅ Secure with:
+
+Managed Identity
+Azure Key Vault CSI Driver
+Network Policies
+
+✅ Observability:
+
+Azure Monitor
+Prometheus + Grafana
+OpenTelemetry exporters
+
+10. Tools You Can Add Later
+
+LangGraph – deterministic agent flow
+Semantic Kernel (Microsoft) – native Foundry integration
+Azure AI Studio – prompt + eval management
+ServiceNow / Jira / PagerDuty
+Vector DB (Azure AI Search / Cosmos DB)
+If you want next:
+
+✅ Production AKS YAMLs
+✅ LangGraph version
+✅ Auto‑remediation with approvals
+✅ Multi‑cluster support
+✅ Security‑hardened version
+
+pythoncodeforagenticai/
+│
+├── app/
+│   ├── orchestrator.py
+│
+├── agents/
+│   ├── metric_agent.py
+│   ├── rca_agent.py
+│   ├── action_agent.py
+│   ├── monitor_agent.py
+│   ├── communication_agent.py
+│
+├── config/
+│   ├── settings.py
+│   ├── llm.py
+│
+├── ui/
+│   ├── streamlit_app.py
+│
+├── k8s/
+│   ├── agent-deployment.yaml
+│   ├── streamlit-deployment.yaml
+│
+├── requirements.txt
+├── .env
+└── README.md
+
+streamlit run ui/streamlit_app.py
+
+git remote add origin https://odluser2177360@dev.azure.com/odluser2177360/odluser2177360/_git/PythoncodeforAgenticAI
+git fetch origin
+git checkout -b master origin/master   # create local tracking branch from remote
+git branch
+git checkout master
+git add .
+ git config --global user.email "sudhanshu.g.kumar@capgemini.com"
+ git config --global user.name "Sudhanshu kumar"
+ git commit -m "Initial commit python agentic ai SRE project"
+git push origin master
+
+http://10.0.0.4:8501/
+==============================================
+Microsoft Foundry
+Created from Azure portal
+API key
+Project endpoint https://agenticsreprivateeast.services.ai.azure.com/api/projects/proj-agenticsreprivateeast
+proj-agenticsreprivateeast
+Azure Openai endpoint
+https://agenticsreprivateeast.openai.azure.com/openai/v1
+===============================================================
+1. Create Fabric Telemetry Store (Simulated)
+1️⃣ Create Fabric Workspace
+Microsoft Fabric → New Workspace
+Enable:
+
+✅ OneLake
+✅ Real‑Time Analytics
+
+signed up for microsoft fabric using https://app.fabric.microsoft.com/home?experience=fabric-developer
+workspace name : agenticsreworkspacefabric
+
+✅ Important Truth (Read this first)
+✅ OneLake is ALWAYS enabled for every Fabric workspace
+✅ Real‑Time Analytics is enabled when you create a KQL Database
+There is no workspace‑level on/off switch.
+
+ 2. Create KQL Database (for fake SRE data) 1: Create a KQL Database (Telemetry Store)
+
+In Fabric:
+
+Real‑Time Analytics → New KQL Database
+Name: sre_poc_telemetry
+
+From your workspace (agenticsreworkspacefabric):
+
+Click ➕ New item
+Select Real-Time Analytics
+Choose KQL Database
+Name it:
+sre_poc_telemetry
+
+
+Create
+
+✅ This will store metrics, logs, AKS events (simulated).
+
+NO — you do NOT need to create a Fabric capacity if:
+
+You are doing a POC
+You are using:
+
+✅ Fabric trial
+✅ Power BI trial
+✅ Existing organizational Fabric capacity
+
+
+You only need:
+
+KQL Database
+OneLake
+Simulated data
+Queries for agents
+
+Why you don’t see “Microsoft Fabric” in Azure Portal
+🔹 Fabric is SaaS, not an ARM resource
+
+You WILL see Fabric only at:
+
+https://app.fabric.microsoft.com
+
+This is by design, not a misconfiguration.
+
+➡️ This is your situation right now
+3. Create Tables (IMPORTANT)
+===============================================
+Opting lakehouse dur to fabric trial version so can not create KQL database in trial.
+Select Lakehouse
+Name it:
+sre_poc_lakehouse
+sre_poc_lakehouse
+
+
+Create telemetry tables
+Insert simulated incidents
+Connect Azure AI Foundry agent
+
+Fabric can be used as its not enabled to create kql database
+=================================================================
+Azure Data Explorer Cluster
+adxagenticsre
+workload : Dev/test
+
+manual scale/instance 1
+https://dataexplorer.azure.com
+
+Spring Boot logs
+   ↓
+Application Insights
+   ↓
+Diagnostic Export
+   ↓
+Azure Data Explorer table
+
+ Step‑by‑Step: How to Run .create table SRETelemetry
+✅ STEP 1: Create a Database (MANDATORY)
+You are currently here:
+ADX Cluster → Overview
+
+Azure Data Explorer Database
+
+database name: sretelAgentic
+
+✅ STEP 2: Open Query Editor (Database Context)
+.create table SRETelemetry (
+    service:string,
+    endpoint:string,
+    latency_ms:int,
+    is_error:bool,
+    cpu:int,
+    pod:string,
+    timestamp:datetime
+)
+``
+Create JSON Ingestion Mapping (Required)
+.create table SRETelemetry ingestion json mapping 'SRETelemetryMapping' '['
+  '{"column":"service","path":"$.service"},'
+  '{"column":"endpoint","path":"$.endpoint"},'
+  '{"column":"latency_ms","path":"$.latency_ms"},'
+  '{"column":"is_error","path":"$.is_error"},'
+  '{"column":"cpu","path":"$.cpu"},'
+  '{"column":"pod","path":"$.pod"},'
+  '{"column":"timestamp","path":"$.timestamp"}'
+']'
+
+✅ Verify mapping
+
+.show table SRETelemetry ingestion mappings
+
+STEP 1 — Simulate Data (Immediate Value)
+.ingest inline into table SRETelemetry <|
+payments,/health,18,false,20,pod-1,now()
+payments,/success,120,false,55,pod-1,now()
+payments,/latency,820,false,82,pod-2,now()
+payments,/fail,190,true,65,pod-3,now()
+orders,/success,95,false,50,pod-2,now()
+orders,/latency,980,false,88,pod-1,now()
+orders,/fail,210,true,70,pod-3,now()
+
+===================================================
+ OPTION 1 (BEST for POC): Application Insights → ADX Export (NO code change)
+This is ideal for your situation, because:
+
+You already use TelemetryClient
+Your Spring Boot code stays unchanged
+AI agents can query ADX
+Looks very clean in architecture reviews
+ Architecture
+Spring Boot (TelemetryClient)
+        ↓
+Application Insights
+        ↓
+Diagnostic Settings / Data Export
+        ↓
+Azure Data Explorer (ADX)
+
+we have application insight
+agenticsreeast-kv
+we will link to ADX
+
+STEP 1: Confirm Application Insights Is Receiving Data
+Before linking to ADX, make sure data is actually arriving.
+
+Azure Portal → Application Insights
+Open Agenticsre-appinsight
+Click Live Metrics
+Hit your endpoints:
+
+/success
+/fail
+/latency
+/health
+
+
+
+✅ If you see metrics / traces moving → telemetry is flowing
+
+
+✅ STEP 2: Link Application Insights → ADX
+Now the important part.
+
+🔗 Option A (Best & Simplest): Diagnostic Settings → ADX
+Steps
+
+Azure Portal → Agenticsre-appinsight
+In left menu → Diagnostic settings
+Click ➕ Add diagnostic setting
+
+
+Configure Diagnostic Setting
+Name
+ai-to-adx-export
+
+Logs / Metrics to Export ✅
+Check ALL of the following:
+
+✅ AppEvents
+✅ AppTraces
+✅ AppMetrics
+✅ AppRequests (important for /success, /fail)
+✅ AppExceptions (optional, but recommended)
+
+
+Destination
+✅ Send to Azure Data Explorer
+Fill in:
+
+Cluster: your ADX cluster (adxagenticsre)
+Database: your ADX database
+Export destination type: Logs and metrics
+
+✅ Click Save
+🎉 That’s it. Linking is DONE.
+
+Diagnostic setting name:
+appinsight-to-eventhub
+
+eventhub namespace
+name: agenteventhubsns 
+eventhub:
+agenteventhub 
+
+https://dataexplorer.azure.com/clusters/adxagenticsre.eastus2/databases/sretelAgentic
+
+.show tables
+SRETelemetry
+| take 10
+
+
+appinsights-eventhub-connection
+
+Spring Boot
+  (TelemetryClient)
+        ↓
+Application Insights
+        ↓
+Diagnostic Settings
+        ↓
+Event Hub
+        ↓
+Azure Data Explorer (ADX)
+
+consumer-group adx-new
+
+
+data connection
+
+appinsights-eventhub-adx
+
+
+AppInsightsRaw
+| summarize count()
+
+
+AppInsightsRaw
+| summarize count()
+
+AppInsightsRaw
+| extend body = parse_json(RawData)
+| project event_time = todatetime(body['time']),
+         name = body.name,
+         message = tostring(body.data.message)
+| order by event_time desc
+| take 20
+
+
+
+AppInsightsRaw
+| extend body = parse_json(RawData)
+| extend msg = tostring(body.data.message)
+| extend endpoint = extract("endpoint=([^ ]+)", 1, msg)
+| extend latency = toint(extract("latency_ms=([0-9]+)", 1, msg))
+| extend is_error = extract("is_error=([^ ]+)", 1, msg)
+| project event_time = todatetime(body['time']),
+         endpoint,
+         latency,
+         is_error
+| order by event_time desc
+
+✅ ✅ STEP 1 — Insert proper synthetic data
+
+.ingest inline into table SRETelemetry <|
+{"service":"payments","endpoint":"/health","latency_ms":18,"is_error":false,"cpu":20,"pod":"pod-1","timestamp":now()}
+{"service":"payments","endpoint":"/success","latency_ms":120,"is_error":false,"cpu":55,"pod":"pod-1","timestamp":now()}
+{"service":"payments","endpoint":"/latency","latency_ms":820,"is_error":false,"cpu":82,"pod":"pod-2","timestamp":now()}
+{"service":"payments","endpoint":"/fail","latency_ms":190,"is_error":true,"cpu":65,"pod":"pod-3","timestamp":now()}
+{"service":"orders","endpoint":"/success","latency_ms":95,"is_error":false,"cpu":50,"pod":"pod-2","timestamp":now()}
+{"service":"orders","endpoint":"/latency","latency_ms":980,"is_error":false,"cpu":88,"pod":"pod-1","timestamp":now()}
+{"service":"orders","endpoint":"/fail","latency_ms":210,"is_error":true,"cpu":70,"pod":"pod-3","timestamp":now()}
+
+✅ ✅ STEP 1 — Create Transformation Query
+
+AppInsightsRaw
+| extend body = parse_json(RawData)
+| extend msg = tostring(body.data.message)
+| extend endpoint = extract("endpoint=([^ ]+)", 1, msg)
+| extend latency_ms = toint(extract("latency_ms=([0-9]+)", 1, msg))
+| extend is_error = tostring(extract("is_error=([^ ]+)", 1, msg))
+| extend cpu = toint(extract("cpu=([0-9]+)", 1, msg))
+| extend pod = extract("pod=([^ ]+)", 1, msg)
+| extend service = "appinsights"
+| extend timestamp = todatetime(body['time'])
+
+
+✅ ✅ STEP 2 — INSERT into SRETelemetry (from raw)
+
+.set-or-append SRETelemetry <|
+AppInsightsRaw
+| extend body = parse_json(RawData)
+| extend msg = tostring(body.data.message)
+| extend endpoint = extract("endpoint=([^ ]+)", 1, msg)
+| extend latency_ms = toint(extract("latency_ms=([0-9]+)", 1, msg))
+| extend is_error = tobool(extract("is_error=([^ ]+)", 1, msg))
+| extend cpu = toint(extract("cpu=([0-9]+)", 1, msg))
+| extend pod = extract("pod=([^ ]+)", 1, msg)
+| extend service = "real-app"
+| project service, endpoint, latency_ms, is_error, cpu, pod,
+         timestamp = todatetime(body['time'])
+
+
+✅ ✅ STEP 3 — Add MORE synthetic scenarios (critical for PoC)
+
+.ingest inline into table SRETelemetry <|
+{"service":"payments","endpoint":"/db","latency_ms":500,"is_error":true,"cpu":70,"pod":"pod-1","timestamp":now()}
+{"service":"payments","endpoint":"/memory","latency_ms":900,"is_error":false,"cpu":95,"pod":"pod-2","timestamp":now()}
+{"service":"orders","endpoint":"/traffic","latency_ms":350,"is_error":false,"cpu":80,"pod":"pod-3","timestamp":now()}
+{"service":"orders","endpoint":"/deploy","latency_ms":200,"is_error":true,"cpu":60,"pod":"pod-1","timestamp":now()}
+
+✅ ✅ STEP 4 — Now YOU HAVE unified dataset ✅
+
+SRETelemetry
+| order by timestamp desc
+``
+
+✅ STEP 5 — Build Decision Matrix (THIS IS YOUR GOAL)
+
+✅ DB Failure
+SRETelemetry
+| where is_error == true
+| summarize error_rate = count() by endpoint
+| where error_rate > 3
+👉 Action:
+RESTART_POD ✅
+
+✅ Memory Leak
+KQLSRETelemetry| summarize avg(latency_ms) by bin(timestamp, 5m)| where avg_latency_ms > 500Show more lines
+👉 Action:
+RESTART_POD ✅
+
+
+✅ Traffic Spike
+KQLSRETelemetry| summarize avg(cpu), avg(latency_ms) by bin(timestamp, 5m)| where avg_cpu > 75 and avg_latency_ms > 200
+
+👉 Action:
+SCALE_UP ✅
+
+
+✅ Bad Deployment
+SRETelemetry
+| where is_error == true
+| summarize errors=count() by bin(timestamp, 5m)
+| where errors > 5
+
+👉 Action:
+ROLLBACK ✅
+
+✅ Feed into AI
+Prompt like:
+Based on SRETelemetry, what action should I take?
+
+
+
+SRETelemetry
+| summarize error_rate = count() by endpoint
+
+
+🚀 ✅ OPTION 1 — ADX UPDATE POLICY (BEST ✅✅✅)
+👉 This is native + automatic inside ADX
+
+✅ What it does
+Whenever data arrives in AppInsightsRaw:
+ADX automatically copies + transforms → SRETelemetry ✅
+
+✅ STEP 1 — Create transformation function
+.create function TransformToSRETelemetry() {
+    AppInsightsRaw
+    | extend body = parse_json(RawData)
+    | extend msg = tostring(body.data.message)
+    | extend endpoint = extract("endpoint=([^ ]+)", 1, msg)
+    | extend latency_ms = toint(extract("latency_ms=([0-9]+)", 1, msg))
+    | extend is_error = tobool(extract("is_error=([^ ]+)", 1, msg))
+    | extend cpu = toint(extract("cpu=([0-9]+)", 1, msg))
+    | extend pod = extract("pod=([^ ]+)", 1, msg)
+    | project service="real",
+              endpoint,
+              latency_ms,
+              is_error,
+              cpu,
+              pod,
+              timestamp=todatetime(body['time'])
+}
+
+
+✅ STEP 2 — Add update policy
+.alter table SRETelemetry policy update @'[{"IsEnabled":true,"Source":"AppInsightsRaw","Query":"TransformToSRETelemetry()","IsTransactional":false}]'
+
+``
+
+AppInsightsRaw
+| order by ingestion_time() desc
+| take 5
+
+
+TransformToSRETelemetry()
+| take 5
+
+
+AppInsightsRaw
+| extend body = parse_json(RawData)
+| project
+    event_time = todatetime(body['time']),
+    message = tostring(body.data.message),
+    ingested_at = ingestion_time()
+| order by event_time desc
+| take 10
+
+
+
+AppInsightsRaw
+| extend body =parse_json(RawData)
+| summarize 
+ total = count(),
+    has_data = countif(isnotempty(RawData))
+	
+	
+	.create table AppInsightsRaw ingestion json mapping "rawMapping" '[{ "column": "RawData", "path": "$" }]'
+	
+	
+	
+	
+	
+	AppInsightsRaw
+| where isnotempty(RawData)
+| extend body = parse_json(RawData)
+| mv-expand rec = body.records
+| project 
+    event_time = todatetime(rec['time']),
+    resourceId = rec['resourceId']
+	
+	
+	AppInsightsRaw
+| where isnotempty(RawData)
+| extend body = parse_json(RawData)
+| mv-expand rec = body.records
+| project rec
+| take 5
+
+AppInsightsRaw
+| where isnotempty(RawData)
+| extend body = parse_json(RawData)
+| mv-expand rec = body.records
+| project tostring(rec)
+| take 5
+
+
+AppInsightsRaw
+| where isnotempty(RawData)
+| extend body = parse_json(RawData)
+| mv-expand rec = body.records
+| where tostring(rec) contains "telemetry_event"
+| project rec
+| take 5
+
+
+
+
+
+
+SRETelemetry
+| summarize 
+    error_rate = countif(is_error),
+    avg_latency = avg(latency_ms)
+  by endpoint
+  
+  SRETelemetry
+| summarize count() by service
+
+
+.show table SRETelemetry policy update
+
+TransformToSRETelemetry()
+| order by timestamp desc
+| take 10
+
+TransformToSRETelemetry()
+| where ingestion_time() > ago(10m)
+| count
+
+
+.create-or-alter function TransformToSRETelemetry() {
+    AppInsightsRaw
+    | where isnotempty(RawData)
+    | extend body = parse_json(RawData)
+    | mv-expand rec = body.records
+    | where rec['Type'] == "AppTraces"
+    | extend msg = tostring(rec['Message'])
+    | where msg contains "telemetry_event"
+    | extend endpoint   = extract(@"endpoint=([^ ]+)", 1, msg)
+    | extend latency_ms = toint(extract(@"latency_ms=([0-9]+)", 1, msg))
+    | extend is_error   = tostring(extract(@"is_error=([^ ]+)", 1, msg)) == "true"
+    | extend cpu        = toint(extract(@"cpu=([0-9]+)", 1, msg))
+    | where isnotempty(endpoint)
+    // ✅ FIX 1: proper timestamp
+    | extend ts = coalesce(todatetime(rec['time']), ingestion_time())
+    // ✅ FIX 2: keep ingestion time explicitly
+    | extend ing_time = ingestion_time()
+    | project 
+        timestamp = ts,
+        endpoint,
+        latency_ms,
+        is_error,
+        cpu,
+        service = "real",
+        ingestion_time = ing_time
+}
+
+
+.create-or-alter function TransformToSRETelemetry() {
+    AppInsightsRaw
+    | where isnotempty(RawData)
+    | extend body = parse_json(RawData)
+    | mv-expand rec = body.records
+    | where rec['Type'] == "AppTraces"
+    | extend msg = tostring(rec['Message'])
+    | where msg contains "telemetry_event"
+    | extend endpoint   = extract(@"endpoint=([^ ]+)", 1, msg)
+    | extend latency_ms = toint(extract(@"latency_ms=([0-9]+)", 1, msg))
+    | extend is_error   = tostring(extract(@"is_error=([^ ]+)", 1, msg)) == "true"
+    | extend cpu        = toint(extract(@"cpu=([0-9]+)", 1, msg))
+    | where isnotempty(endpoint)
+    // ✅ Proper timestamp
+    | extend ts = coalesce(todatetime(rec['time']), ingestion_time())
+    // ✅ MUST project final schema
+    | project 
+        timestamp = ts,
+        endpoint,
+        latency_ms,
+        is_error,
+        cpu,
+        service = "real"
+}
+
+
+.create-or-alter function TransformToSRETelemetry() {
+    AppInsightsRaw
+    | where isnotempty(RawData)
+    | extend body = parse_json(RawData)
+    | mv-expand rec = body.records
+    | where rec['Type'] == "AppTraces"
+    | extend msg = tostring(rec['Message'])
+    | where msg contains "telemetry_event"
+    | extend endpoint   = extract(@"endpoint=([^ ]+)", 1, msg)
+    | extend latency_ms = toint(extract(@"latency_ms=([0-9]+)", 1, msg))
+    | extend is_error   = tostring(extract(@"is_error=([^ ]+)", 1, msg)) == "true"
+    | extend cpu        = toint(extract(@"cpu=([0-9]+)", 1, msg))
+    | where isnotempty(endpoint)
+    | extend ts = coalesce(todatetime(rec['time']), ingestion_time())
+    // ✅ THIS WAS MISSING
+    | project 
+        timestamp = ts,
+        endpoint,
+        latency_ms,
+        is_error,
+        cpu,
+        service = "real"
+}
+
+==================================================
+🚀 Option 1: Manual ingestion using Query (FASTEST)
+
+Go to your ADX cluster → Query editor and run:
+
+.ingest inline into table SRETelemetry <|
+[
+  {
+    "timestamp": datetime(2026-04-30T10:00:00Z),
+    "service": "payment-service",
+    "event_type": "latency",
+    "cpu": 85,
+    "memory": 78,
+    "latency": 1200,
+    "error": false,
+    "endpoint": "/api/pay",
+    "pod": "pod-1",
+    "request_count": 1,
+    "restart_count": 0
+  }
+]
+
+SRETelemetry
+| take 10
+
+SRETelemetry
+| summarize count() by event_type
+
+SRETelemetry
+| take 10
+| extend raw = pack_all()
+| project raw
+
+
+SRETelemetry
+| where timestamp > ago(10m)
+| order by timestamp desc
+| take 100
+
+
+SRETelemetry
+| where timestamp > ago(10m)
+| summarize 
+    avg_cpu = avg(cpu),
+    avg_memory = avg(memory),
+    avg_latency = avg(latency),
+    error_rate = countif(error == true) * 1.0 / count(),
+    total_requests = sum(request_count),
+    max_restarts = max(restart_count)
+by service
+
+
+
+.show ingestion failures
+
+.show table SRETelemetry ingestion mappings
+
+SRETelemetry
+| summarize max(timestamp), max(ingestion_time())
+
+
+SRETelemetry
+| where isnotempty(service)
+| where cpu > 80 or latency > 500
+
+
+.ingest inline into table SRETelemetry
+with (
+    format = "multijson",
+    ingestionMappingReference = "SRETelemetryMapping"
+)
+<|
+[
+  {
+    "timestamp": "2026-04-30T10:00:00Z",
+    "service": "payment-service",
+    "event_type": "latency",
+    "cpu": 85,
+    "memory": 78,
+    "latency": 1200,
+    "error": false,
+    "endpoint": "/api/pay",
+    "pod": "pod-1",
+    "request_count": 1,
+    "restart_count": 0
+  }
+]
+
+
+.ingest inline into table SRETelemetry
+with (
+    format = "json",
+    ingestionMappingReference = "SRETelemetryMapping"
+)
+<|
+{"timestamp":"2026-04-30T10:00:00Z","service":"payment-service","event_type":"latency","cpu":85,"memory":78,"latency":1200,"error":false,"endpoint":"/api/pay","pod":"pod-1","request_count":1,"restart_count":0}
+
+
+
+
+.ingest inline into table SRETelemetry
+with (
+    format = "json",
+    ingestionMappingReference = "SRETelemetryMapping"
+)
+<|
+{"timestamp":"2026-04-30T10:20:00Z","service":"demosre","pod":"demosre-pod-4","endpoint":"/api/health","cpu":45,"memory":49.3,"latency":90,"error":false,"event_type":"health_check","request_count":100,"restart_count":0}
+
+
+SRETelemetry
+| where ingestion_time() > ago(6m)
+| order by ingestion_time() desc
+| project
+    ingestionTime = ingestion_time(),
+    timestamp,
+    timestamp_type = gettype(timestamp),
+    service,
+    service_type = gettype(service),
+    event_type,
+    cpu,
+    cpu_type = gettype(cpu),
+    memory,
+    memory_type = gettype(memory),
+    latency,
+    latency_type = gettype(latency),
+    error,
+    error_type = gettype(error),
+    endpoint,
+    pod,
+    request_count,
+    restart_count
+| take 200
+
+SRETelemetry
+| where ingestion_time() > ago(30m)
+| summarize count() by service
+
+
+SRETelemetry
+| where ingestion_time() > ago(220m)
+| where service == "demo"
+| order by ingestion_time() desc
+| project ingestionTime=ingestion_time(), timestamp, service, event_type, cpu, memory, latency, error, endpoint, pod, request_count, restart_count
+
+
+
+SRETelemetry
+| where ingestion_time() > ago(220m)
+| where service in ("demo", "payment-service")
+| order by ingestion_time() desc
+| project
+    ingestionTime = ingestion_time(),
+    timestamp,
+    service,
+    event_type,
+    cpu,
+    memory,
+    latency,
+    error,
+    endpoint,
+    pod,
+    request_count,
+    restart_count

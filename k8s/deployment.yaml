@@ -1,0 +1,29 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: demo-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: demo-app
+  template:
+    metadata:
+      labels:
+        app: demo-app
+    spec:
+      containers:
+      - name: demo-app
+        image: demohackathonacr.azurecr.io/demo-app:v6
+        ports:
+        - containerPort: 8080
+        env:
+        - name: APPLICATIONINSIGHTS_CONNECTION_STRING
+          value: Azure-eventhub-connection-string
+        # - name: JAVA_TOOL_OPTIONS
+        #   value: "-javaagent:/app/applicationinsights-agent.jar"
+        - name: AZURE_EVENTHUB_CONNECTION_STRING
+          value: "xxx"
+        - name: AZURE_EVENTHUB_EVENT_HUB_NAME
+          value: "xxx"
