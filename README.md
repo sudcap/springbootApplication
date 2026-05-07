@@ -19,8 +19,8 @@ If you want to learn more about creating good readme files then refer the follow
 - [Visual Studio Code](https://github.com/Microsoft/vscode)
 - [Chakra Core](https://github.com/Microsoft/ChakraCore)
 
-Email/Username: odl_user_2177360@sandboxailabs1009.onmicrosoft.com
-Password: nrm+x&CM
+Email/Username:
+Password: 
 http://dev.azure.com/odluser2177360
 
 https://github.com/
@@ -82,7 +82,7 @@ git checkout -b master origin/master   # create local tracking branch from remot
 git branch
 git checkout master
 git add .
- git config --global user.email "sudhanshu.g.kumar@capgemini.com"
+ git config --global user.email ****
  git config --global user.name "Sudhanshu kumar"
  git commit -m "Initial commit sprinboot application"
 git push origin master
@@ -362,8 +362,8 @@ https://aka.ms/azpipelines-parallelism-request
 ============================================================================
 GitHUb copilot access
 user:odluser2177360
-passwd: nrm+x&CM2026
-email: sudhanshu.g.kumar@capgemini.com
+passwd: ****
+email:***
 ====================================================
 To install python
 https://www.python.org/downloads/
@@ -503,7 +503,7 @@ git checkout -b master origin/master   # create local tracking branch from remot
 git branch
 git checkout master
 git add .
- git config --global user.email "sudhanshu.g.kumar@capgemini.com"
+ git config --global user.email "***"
  git config --global user.name "Sudhanshu kumar"
  git commit -m "Initial commit python agentic ai SRE project"
 git push origin master
